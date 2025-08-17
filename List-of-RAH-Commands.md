@@ -18,5 +18,5 @@ Commands for Raise of the Action Hero will use the syntax of "/rah command". I w
 
 */rah print [on|off] - enables or disables RAH sending helpful hint messages to the chatbox.
 
-/rah map [on|off] - enables or disables RAH automatically unlocking the mouse when the map is open and your character is not moving.
+*/rah map [on|off] - enables or disables RAH automatically unlocking the mouse when the map is open and your character is not moving.
 
