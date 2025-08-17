@@ -37,3 +37,18 @@ Rushing Jade Wind<br>
 ```
 <br>
 This macro will cast Rushing Jade Wind by default, but if alt is pushed will cancel the buff.
+
+
+***
+Messy do-half-the-things macro - The following is a macro I crafted that I use on all my characters that does half of the useful things and then also a choice of five spells. This makes for easy keybinding of multiple things to a single button with mods.
+
+```
+/stopcasting
+/cleartarget
+/dismount
+/leavevehicle
+/click [mod:alt,mod:ctrl] MultiBar5Button2; [mod:ctrl] MultiBar5Button3; [mod:shift] MultiBar5Button4; [mod:alt] MultiBar5Button5; [flyable,nostealth] MultiBar5Button1; [nomod,nostealth] MultiBar5Button2
+```
+<br>
+This macro will when pressed, stop casting, cleartarget, dismount, leave a vehicle, then attempt to cast a spell depending on if a mod is pressed or if you are in flying zone or not.<br><br>
+I have bar 5 setup with a flying mount, ground mount, passenger mount, vendor yak, and hearthstone. As a bonus, this is the macro I have right click bound to using RAH's right mouse mouselook override.
