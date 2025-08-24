@@ -1,7 +1,7 @@
 Many spells can be tedious to use, particularly if you want a more action-oriented combat gameplay. Consider the following macros as ideas to speed up combat!
 
 ***
-**Ground-targeted spells** - many ground target spells can be told to target the ground at the player's feet. While not what you want in every circumstances, positioning your character in advance can reduce the time it takes to move your cursor around.
+**Ground-targeted spells** - many ground target spells can be told to target the ground at the player's feet. While not what you want in every circumstance, positioning your character in advance can reduce the time it takes to move your cursor around.
 
 Ring of Peace<br>
 ```
